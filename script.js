@@ -75,29 +75,31 @@
       "projects.filterAll": "All",
       "projects.filterFullstack": "Full Stack",
       "projects.filterFrontend": "Front-end",
-      "projects.filterTools": "Native & Tools",
+      "projects.filterTools": "Native & Backend",
       "projects.browseAll": "Browse all repositories on GitHub",
-      "proj.battery.category": "Native & Tools",
+      "proj.battery.category": "Native & Backend",
       "proj.battery.desc":
         "Lightweight, modern flat battery monitor for the macOS menu bar with real-time telemetry, Dynamic and Monochrome modes, and native SF Pro typography.",
-      "proj.shortener.category": "Front-end",
-      "proj.shortener.desc":
-        "Clean TypeScript and React 18 URL shortening application built with Vite, Sass, and Axios, featuring instant one-click clipboard copy.",
+      "proj.portfolio.category": "Front-end",
+      "proj.portfolio.title": "Personal Portfolio & Resume",
+      "proj.portfolio.desc":
+        "Bilingual (EN/PT-BR) portfolio and interactive resume built with semantic HTML5, modern CSS (light-dark(), scroll-driven animations), and zero-dependency JavaScript on GitHub Pages.",
       "proj.consultorio.category": "Full Stack",
       "proj.consultorio.title": "Consultório — Clinic Management",
       "proj.consultorio.desc":
         "Capstone project (TCC) for FATEC Rubens Lara — a full-stack medical clinic management platform pairing a Node.js REST API with a React front-end.",
-      "proj.spotify.category": "Native & Tools",
-      "proj.spotify.desc":
-        "JavaScript wrapper library for the Spotify Web API built with test-driven development (Mocha) and automated code coverage reporting via NYC.",
+      "proj.javaoop.category": "Native & Backend",
+      "proj.javaoop.title": "Java OOP Collection",
+      "proj.javaoop.desc":
+        "Curated object-oriented programming exercises and problem sets implemented in Java during Systems Analysis and Development studies at FATEC.",
       "proj.todo.category": "Full Stack",
       "proj.todo.desc":
-        "Task management application pairing a Node.js, Express, and MongoDB REST API with both standard React and Redux front-end implementations.",
+        "Task management application pairing a Node.js, Express, and MongoDB REST API with both standard React (Ant Design) and Redux front-end implementations.",
       "proj.calc.category": "Front-end",
       "proj.calc.desc":
         "Interactive calculator built in React with clean component architecture and responsive state management.",
       "links.github": "GitHub",
-      "links.liveDemo": "Live Demo",
+      "links.liveSite": "Live Site",
       "links.frontend": "Frontend",
       "links.backend": "Backend",
       "skills.title": "Technical Skills",
@@ -205,29 +207,31 @@
       "projects.filterAll": "Todos",
       "projects.filterFullstack": "Full Stack",
       "projects.filterFrontend": "Front-end",
-      "projects.filterTools": "Nativo & Ferramentas",
+      "projects.filterTools": "Nativo & Back-end",
       "projects.browseAll": "Ver todos os repositórios no GitHub",
-      "proj.battery.category": "Nativo & Ferramentas",
+      "proj.battery.category": "Nativo & Back-end",
       "proj.battery.desc":
         "Monitor de bateria leve e minimalista para a barra de menus do macOS com telemetria em tempo real, modos Dinâmico e Monocromático e tipografia nativa SF Pro.",
-      "proj.shortener.category": "Front-end",
-      "proj.shortener.desc":
-        "Aplicação de encurtamento de URLs em TypeScript e React 18 construída com Vite, Sass e Axios, com cópia rápida para a área de transferência.",
+      "proj.portfolio.category": "Front-end",
+      "proj.portfolio.title": "Portfólio Pessoal & Currículo",
+      "proj.portfolio.desc":
+        "Portfólio bilíngue (EN/PT-BR) e currículo interativo construído com HTML5 semântico, CSS moderno (light-dark(), animações controladas por scroll) e JavaScript puro no GitHub Pages.",
       "proj.consultorio.category": "Full Stack",
       "proj.consultorio.title": "Consultório — Gestão de Clínica",
       "proj.consultorio.desc":
         "TCC apresentado na FATEC Rubens Lara — plataforma full stack de gestão de consultório médico unindo API REST em Node.js e front-end em React.",
-      "proj.spotify.category": "Nativo & Ferramentas",
-      "proj.spotify.desc":
-        "Biblioteca wrapper em JavaScript para a Spotify Web API desenvolvida com TDD (Mocha) e relatório de cobertura de código via NYC.",
+      "proj.javaoop.category": "Nativo & Back-end",
+      "proj.javaoop.title": "Coleção Java POO",
+      "proj.javaoop.desc":
+        "Exercícios e listas de Programação Orientada a Objetos implementados em Java durante o curso de Análise e Desenvolvimento de Sistemas na FATEC.",
       "proj.todo.category": "Full Stack",
       "proj.todo.desc":
-        "Aplicação de gerenciamento de tarefas integrando API REST em Node.js, Express e MongoDB com versões de front-end em React e Redux.",
+        "Aplicação de gerenciamento de tarefas integrando API REST em Node.js, Express e MongoDB com versões de front-end em React (Ant Design) e Redux.",
       "proj.calc.category": "Front-end",
       "proj.calc.desc":
         "Calculadora interativa construída em React com arquitetura de componentes limpa e gerenciamento de estado responsivo.",
       "links.github": "GitHub",
-      "links.liveDemo": "Demo",
+      "links.liveSite": "Ver site",
       "links.frontend": "Frontend",
       "links.backend": "Backend",
       "skills.title": "Competências Técnicas",
