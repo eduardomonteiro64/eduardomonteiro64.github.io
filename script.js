@@ -75,26 +75,25 @@
       "projects.filterAll": "All",
       "projects.filterFullstack": "Full Stack",
       "projects.filterFrontend": "Front-end",
-      "projects.filterTools": "Native & Backend",
+      "projects.filterTools": "Native",
       "projects.browseAll": "Browse all repositories on GitHub",
       "proj.quantogasto.category": "Featured Project · Full Stack",
       "proj.quantogasto.desc":
         "End-to-end encrypted, fast, offline-first personal finance and expense tracking web app (PWA) with customizable themes and cloud sync.",
-      "proj.battery.category": "Native & Backend",
+      "proj.battery.category": "Native",
       "proj.battery.desc":
         "Lightweight, modern flat battery monitor for the macOS menu bar with real-time telemetry, Dynamic and Monochrome modes, and native SF Pro typography.",
       "proj.portfolio.category": "Front-end",
       "proj.portfolio.title": "Personal Portfolio & Resume",
       "proj.portfolio.desc":
         "Bilingual (EN/PT-BR) portfolio and interactive resume built with semantic HTML5, modern CSS (light-dark(), scroll-driven animations), and zero-dependency JavaScript on GitHub Pages.",
+      "proj.nextblog.category": "Front-end",
+      "proj.nextblog.desc":
+        "Personal technical blog built with Next.js static site generation (SSG) covering React, Next.js routing, Material UI, and JavaScript fundamentals.",
       "proj.consultorio.category": "Full Stack",
       "proj.consultorio.title": "Consultório — Clinic Management",
       "proj.consultorio.desc":
         "Capstone project (TCC) for FATEC Rubens Lara — a full-stack medical clinic management platform pairing a Node.js REST API with a React front-end.",
-      "proj.javaoop.category": "Native & Backend",
-      "proj.javaoop.title": "Java OOP Collection",
-      "proj.javaoop.desc":
-        "Curated object-oriented programming exercises and problem sets implemented in Java during Systems Analysis and Development studies at FATEC.",
       "proj.todo.category": "Full Stack",
       "proj.todo.desc":
         "Task management application pairing a Node.js, Express, and MongoDB REST API with both standard React (Ant Design) and Redux front-end implementations.",
@@ -211,26 +210,25 @@
       "projects.filterAll": "Todos",
       "projects.filterFullstack": "Full Stack",
       "projects.filterFrontend": "Front-end",
-      "projects.filterTools": "Nativo & Back-end",
+      "projects.filterTools": "Nativo",
       "projects.browseAll": "Ver todos os repositórios no GitHub",
       "proj.quantogasto.category": "Projeto Principal · Full Stack",
       "proj.quantogasto.desc":
         "Aplicação web (PWA) de controle financeiro pessoal criptografada ponta a ponta, rápida e offline-first, com temas personalizáveis e sincronização em nuvem.",
-      "proj.battery.category": "Nativo & Back-end",
+      "proj.battery.category": "Nativo",
       "proj.battery.desc":
         "Monitor de bateria leve e minimalista para a barra de menus do macOS com telemetria em tempo real, modos Dinâmico e Monocromático e tipografia nativa SF Pro.",
       "proj.portfolio.category": "Front-end",
       "proj.portfolio.title": "Portfólio Pessoal & Currículo",
       "proj.portfolio.desc":
         "Portfólio bilíngue (EN/PT-BR) e currículo interativo construído com HTML5 semântico, CSS moderno (light-dark(), animações controladas por scroll) e JavaScript puro no GitHub Pages.",
+      "proj.nextblog.category": "Front-end",
+      "proj.nextblog.desc":
+        "Blog técnico pessoal desenvolvido com geração estática (SSG) em Next.js com artigos sobre React, roteamento no Next.js, Material UI e fundamentos de JavaScript.",
       "proj.consultorio.category": "Full Stack",
       "proj.consultorio.title": "Consultório — Gestão de Clínica",
       "proj.consultorio.desc":
         "TCC apresentado na FATEC Rubens Lara — plataforma full stack de gestão de consultório médico unindo API REST em Node.js e front-end em React.",
-      "proj.javaoop.category": "Nativo & Back-end",
-      "proj.javaoop.title": "Coleção Java POO",
-      "proj.javaoop.desc":
-        "Exercícios e listas de Programação Orientada a Objetos implementados em Java durante o curso de Análise e Desenvolvimento de Sistemas na FATEC.",
       "proj.todo.category": "Full Stack",
       "proj.todo.desc":
         "Aplicação de gerenciamento de tarefas integrando API REST em Node.js, Express e MongoDB com versões de front-end em React (Ant Design) e Redux.",
