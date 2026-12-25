@@ -1,7 +1,7 @@
 (() => {
   const TRANSLATIONS = {
     en: {
-      pageTitle: "Eduardo Monteiro — Senior Full Stack Engineer",
+      pageTitle: "Eduardo Siqueira — Senior Full Stack Engineer",
       skipToContent: "Skip to content",
       "nav.experience": "Experience",
       "nav.projects": "Projects",
@@ -77,6 +77,9 @@
       "projects.filterFrontend": "Front-end",
       "projects.filterTools": "Native & Backend",
       "projects.browseAll": "Browse all repositories on GitHub",
+      "proj.quantogasto.category": "Featured Project · Full Stack",
+      "proj.quantogasto.desc":
+        "End-to-end encrypted, fast, offline-first personal finance and expense tracking web app (PWA) with customizable themes and cloud sync.",
       "proj.battery.category": "Native & Backend",
       "proj.battery.desc":
         "Lightweight, modern flat battery monitor for the macOS menu bar with real-time telemetry, Dynamic and Monochrome modes, and native SF Pro typography.",
@@ -100,6 +103,7 @@
         "Interactive calculator built in React with clean component architecture and responsive state management.",
       "links.github": "GitHub",
       "links.liveSite": "Live Site",
+      "links.visitSite": "Visit Website",
       "links.frontend": "Frontend",
       "links.backend": "Backend",
       "skills.title": "Technical Skills",
@@ -133,7 +137,7 @@
       "footer.backToTop": "Back to top ↑",
     },
     pt: {
-      pageTitle: "Eduardo Monteiro — Desenvolvedor Full Stack Sênior",
+      pageTitle: "Eduardo Siqueira — Desenvolvedor Full Stack Sênior",
       skipToContent: "Ir para o conteúdo",
       "nav.experience": "Experiência",
       "nav.projects": "Projetos",
@@ -209,6 +213,9 @@
       "projects.filterFrontend": "Front-end",
       "projects.filterTools": "Nativo & Back-end",
       "projects.browseAll": "Ver todos os repositórios no GitHub",
+      "proj.quantogasto.category": "Projeto Principal · Full Stack",
+      "proj.quantogasto.desc":
+        "Aplicação web (PWA) de controle financeiro pessoal criptografada ponta a ponta, rápida e offline-first, com temas personalizáveis e sincronização em nuvem.",
       "proj.battery.category": "Nativo & Back-end",
       "proj.battery.desc":
         "Monitor de bateria leve e minimalista para a barra de menus do macOS com telemetria em tempo real, modos Dinâmico e Monocromático e tipografia nativa SF Pro.",
@@ -232,6 +239,7 @@
         "Calculadora interativa construída em React com arquitetura de componentes limpa e gerenciamento de estado responsivo.",
       "links.github": "GitHub",
       "links.liveSite": "Ver site",
+      "links.visitSite": "Acessar Site",
       "links.frontend": "Frontend",
       "links.backend": "Backend",
       "skills.title": "Competências Técnicas",
